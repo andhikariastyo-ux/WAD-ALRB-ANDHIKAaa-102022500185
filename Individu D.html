@@ -1,0 +1,89 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruang Poliklinik</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+
+  <h1>Data Ruang Politeknik</h1>
+
+    <h2>Tambah Ruangan</h2>
+
+    <form>
+
+        <label>Nama Poli</label>
+        
+        <select name="nama_poli">
+            <option value="">-- Pilih --</option>
+            <option value="Poli Umum">Poli Umum</option>
+            <option value="Poli Gigi">Poli Gigi</option>
+        </select>
+
+
+        <label>Lokasi Gedung</label>
+        
+        <input type="text" name="lokasi_gedung" placeholder="Contoh: Gedung A">
+
+        <label>Nomor Ruangan</label>
+    
+        <input type="text" name="nomor_ruangan" placeholder="Contoh: A-101">
+
+
+        <label>Inventaris Alat Medis</label>
+        
+        <textarea name="inventaris" placeholder="Contoh: Stetoskop, Tensimeter"></textarea>
+
+        <button type="submit">Simpan Data</button>
+
+    </form>
+
+    <h2>Daftar Ruang Poliklinik</h2>
+
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama Poli</th>
+                <th>Lokasi Gedung</th>
+                <th>Nomor Ruangan</th>
+                <th>Inventaris Alat Medis</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>1</td>
+                <td>Poli Umum</td>
+                <td>Gedung A</td>
+                <td>A-101</td>
+                <td>Stetoskop, Tensimeter</td>
+                <td>
+                    <button>Edit</button>
+                    <button>Hapus</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Poli Gigi</td>
+                <td>Gedung B</td>
+                <td>B-201</td>
+                <td>Kursi Gigi, Dental Unit</td>
+                <td>
+                    <button>Edit</button>
+                    <button>Hapus</button>
+                </td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+ </body>
+ </html>
